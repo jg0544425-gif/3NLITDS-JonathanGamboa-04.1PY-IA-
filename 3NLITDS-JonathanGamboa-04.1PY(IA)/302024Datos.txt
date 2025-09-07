@@ -1,0 +1,14 @@
+Nombres: Jonathan
+Apellidos: Gamboa
+Edad: 19 anios
+Estatura: 1.73
+Telefono: 9612787925
+Genero: Hombre
+
+Nombres: Jonathan
+Apellidos: Gamboa
+Edad: 19 anios
+Estatura: 1.73
+Telefono: 9612787925
+Genero: Hombre
+
